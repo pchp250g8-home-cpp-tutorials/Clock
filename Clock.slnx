@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Clock/Clock.vcxproj" Id="3c0de762-7ee6-4dbf-ac7b-370d1bcfb6e1" />
+</Solution>
