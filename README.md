@@ -3,7 +3,7 @@ The program does the following:
   1. Loads the PDCurses library.
   2. Creates a standard terminal size window (80 columns, 25 rows).
   3. Clears the created window.
-  4. Displays the current time in the format "hours:minutes:seconds" in 1 column and 1 row.
+  4. Displays a label with the current time in the format "hours:minutes:seconds" in 1 column and 1 row.
   5. Pauses execution for 1 second.
   6. Waiting for a key to be pressed.
   7. Repeats steps 4,5,6. If a key is pressed goes to step 8.
